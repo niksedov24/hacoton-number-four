@@ -60,9 +60,9 @@ export default function ChallengesSection() {
 
   const currentLevel = totalXp >= 700 ? 'Свой в ТСПК'
     : totalXp >= 451 ? 'Энтузиаст'
-    : totalXp >= 251 ? 'Студент'
-    : totalXp >= 101 ? 'Исследователь'
-    : 'Новичок';
+      : totalXp >= 251 ? 'Студент'
+        : totalXp >= 101 ? 'Исследователь'
+          : 'Новичок';
 
   return (
     <section id="challenges" style={{ background: 'var(--bg-primary)', padding: '100px 0', width: '100%' }}>
@@ -83,7 +83,7 @@ export default function ChallengesSection() {
             border: '1px solid rgba(124,106,247,0.2)',
             marginBottom: '20px',
           }}>
-            30 карточек
+            Задания
           </span>
           <h2 style={{
             fontSize: 'clamp(1.8rem, 4vw, 2.8rem)',
@@ -302,8 +302,8 @@ export default function ChallengesSection() {
                     whiteSpace: 'nowrap',
                   }}>
                     {weekCompleted === weekChallenges.length
-                    ? <span style={{ display: 'flex', alignItems: 'center', gap: '5px' }}><CheckCircle2 size={13} strokeWidth={2} />Завершена</span>
-                    : `${weekCompleted}/${weekChallenges.length}`}
+                      ? <span style={{ display: 'flex', alignItems: 'center', gap: '5px' }}><CheckCircle2 size={13} strokeWidth={2} />Завершена</span>
+                      : `${weekCompleted}/${weekChallenges.length}`}
                   </div>
                 </div>
 

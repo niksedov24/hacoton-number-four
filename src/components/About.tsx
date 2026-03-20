@@ -5,8 +5,8 @@ import type { LucideIcon as LucideIconType } from 'lucide-react';
 const features = [
   {
     Icon: LayoutGrid,
-    title: 'Карточки А6',
-    desc: 'Каждый день — отдельная карточка с заданием. Можно распечатать или проходить онлайн.',
+    title: 'Карточки с заданиями',
+    desc: 'Каждый день - отдельная карточка с заданием. За каждое выполненное получайте очки',
   },
   {
     Icon: Zap,
